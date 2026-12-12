@@ -32,7 +32,7 @@ This project is a **Cisco Packet Tracer** simulation of a small wide-area networ
 
 ## 🗺️ Network Topology
 
-![Network Topology](docs/topology.png)
+![Network Topology](topology.png)
 
 > 📸 Tip: add a screenshot of the actual Packet Tracer workspace as `docs/packet-tracer.png` and reference it here.
 
@@ -92,7 +92,7 @@ This project is a **Cisco Packet Tracer** simulation of a small wide-area networ
 
 The DNS server holds an `A` record that points `www.facebook.com` to the **public NAT address** `210.11.11.4`. The expected flow when a client opens the site is:
 
-![DNS and NAT flow](docs/flow.png)
+![DNS and NAT flow](flow.png)
 
 1. The client sends a DNS query to `192.168.60.2` through its local router, across the serial link, and through GAZA to the public network.
 2. The DNS server answers with `210.11.11.4`.
@@ -114,12 +114,11 @@ The DNS server holds an `A` record that points `www.facebook.com` to the **publi
 ## 📂 Repository Structure
 
 ```
-final-network-project-/
-├── final_project.pkt     # Packet Tracer project file
-├── project_report.pdf    # Project report
-├── docs/
-│   ├── topology.png      # Network topology diagram
-│   └── flow.png          # DNS + NAT traffic flow
+final-networks-project-/
+├── final project (2).pkt             # Packet Tracer project file
+├── donia alleddawi_2320221958.pdf    # Project report
+├── topology.png                      # Network topology diagram
+├── flow.png                          # DNS + NAT traffic flow
 ├── LICENSE
 └── README.md
 ```
@@ -134,7 +133,7 @@ final-network-project-/
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/DuniaAlleddawi/network-project.git
+git clone https://github.com/DuniaAlleddawi/final-networks-project-.git
 
 # 2. Open final_project.pkt with Cisco Packet Tracer
 ```
